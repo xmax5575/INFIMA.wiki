@@ -13,7 +13,7 @@ Sustav je namijenjen učenicima različitih uzrasta i razina znanja, kao i instr
 
 -Sudjeluje u online sesijama
 
--Prima automatske bilješke i zadatke
+-Prima bilješke i zadatke
 
 -Ostavlja ocjene i recenzije
 

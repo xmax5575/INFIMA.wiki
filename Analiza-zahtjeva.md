@@ -39,3 +39,16 @@
 ---
 
 
+
+
+
+| ID zahtjeva | Opis                                                                                   | Prioritet |
+|--------------|----------------------------------------------------------------------------------------|------------|
+| NF-1.1       | Sustav treba koristiti OAuth 2.0 standard za autentikaciju i autorizaciju korisnika.   | Visok      |
+| NF-2.1       | Sustav mora podržati rad do 100 korisnika bez smanjenja performansi.                   | Visok      |
+| NF-3.1       | Sustav mora biti dostupna većinu vremena tijekom godine (osim za planirano održavanje).| Visok      |
+| NF-4.1       | Sustav treba imati jasnu dokumentaciju.                                                | Visok      |
+| NF-4.2       | Sustav treba biti oblikovan tako da je lako održiv.                                   | Visok      |
+| NF-5.1       | Sustav mora ograničiti korisnika na pristup jedino onim resursima kojima ima pristup.  | Visok      |
+| NF-5.2       | Sustav treba biti oblikovan tako da omogućuje jednostavno korištenje.                 | Visok      |
+

@@ -1,1 +1,1 @@
-[Funkcionalni-zahtjevi.md](https://github.com/user-attachments/files/23094190/Funkcionalni-zahtjevi)
+[Funkcionalni-zahtjevi](https://github.com/user-attachments/files/23094190/Funkcionalni-zahtjevi)

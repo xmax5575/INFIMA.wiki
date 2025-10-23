@@ -44,11 +44,12 @@
 
 | ID zahtjeva | Opis                                                                                   | Prioritet |
 |--------------|----------------------------------------------------------------------------------------|------------|
-| NF-1.1       | Sustav treba koristiti OAuth 2.0 standard za autentikaciju i autorizaciju korisnika.   | Visok      |
-| NF-2.1       | Sustav mora podržati rad do 100 korisnika bez smanjenja performansi.                   | Visok      |
-| NF-3.1       | Sustav mora biti dostupna većinu vremena tijekom godine (osim za planirano održavanje).| Visok      |
-| NF-4.1       | Sustav treba imati jasnu dokumentaciju.                                                | Visok      |
-| NF-4.2       | Sustav treba biti oblikovan tako da je lako održiv.                                   | Visok      |
-| NF-5.1       | Sustav mora ograničiti korisnika na pristup jedino onim resursima kojima ima pristup.  | Visok      |
-| NF-5.2       | Sustav treba biti oblikovan tako da omogućuje jednostavno korištenje.                 | Visok      |
+| NF-1.1       | Sustav mora koristiti OAuth 2.0 protokol za autentikaciju i autorizaciju korisnika.    | Visok      |
+| NF-2.1       | Sustav treba omogućiti istovremeni rad do 100 korisnika bez gubitka performansi.       | Visok      |
+| NF-3.1       | Sustav mora biti dostupan veći dio godine, osim u razdobljima planiranog održavanja.   | Visok      |
+| NF-4.1       | Potrebno je osigurati jasnu i potpunu dokumentaciju sustava.                          | Visok      |
+| NF-4.2       | Sustav treba biti dizajniran tako da se lako održava i nadograđuje.                   | Visok      |
+| NF-5.1       | Korisniku mora biti omogućen pristup samo onim resursima za koje ima ovlasti.          | Visok      |
+| NF-5.2       | Sustav treba biti dizajniran na način koji omogućuje jednostavnu i intuitivnu upotrebu.| Visok      |
+| NF-5.3       | Sustav bi se trebao u potpunosti učitati u roku kraćem od 3 sekunde.                   | Visok      |
 

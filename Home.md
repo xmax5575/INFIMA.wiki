@@ -7,7 +7,7 @@
 ## Fakultet elektrotehnike i računarstva
 
 
-Tim: TG16.3
+Tim: TG16.02
 
 STEM-Tutorstvo
 

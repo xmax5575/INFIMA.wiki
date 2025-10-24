@@ -51,5 +51,5 @@
 | NF-4.2       | Sustav treba biti dizajniran tako da se lako održava i nadograđuje.                   | Visok      |
 | NF-5.1       | Korisniku mora biti omogućen pristup samo onim resursima za koje ima ovlasti.          | Visok      |
 | NF-5.2       | Sustav treba biti dizajniran na način koji omogućuje jednostavnu i intuitivnu upotrebu.| Visok      |
-| NF-5.3       | Sustav bi se trebao u potpunosti učitati u roku kraćem od 3 sekunde.                   | Srednji      |
+| NF-6.3       | Sustav bi se trebao u potpunosti učitati u roku kraćem od 3 sekunde.                   | Srednji      |
 

@@ -41,7 +41,7 @@
 
 
 
-## 🛡️ NF1 – Sigurnosni zahtjevi (Security)
+##  NF1 – Sigurnosni zahtjevi (Security)
 
 | ID zahtjeva | Opis | Prioritet |
 |--------------|------|------------|
@@ -54,7 +54,7 @@
 
 ---
 
-## ⚡ NF2 – Performanse (Performance)
+##  NF2 – Performanse 
 
 | ID zahtjeva | Opis | Prioritet |
 |--------------|------|------------|
@@ -63,7 +63,7 @@
 
 ---
 
-## 🔁 NF3 – Pouzdanost i dostupnost (Reliability / Availability)
+##  NF3 – Pouzdanost i dostupnost 
 
 | ID zahtjeva | Opis | Prioritet |
 |--------------|------|------------|
@@ -71,7 +71,7 @@
 
 ---
 
-## 🧩 NF4 – Održavanje i dokumentacija (Maintainability / Documentation)
+##  NF4 – Održavanje i dokumentacija 
 
 | ID zahtjeva | Opis | Prioritet |
 |--------------|------|------------|
@@ -80,7 +80,7 @@
 
 ---
 
-## 👨‍💻 NF5 – Upotrebljivost (Usability)
+##  NF5 – Upotrebljivost 
 
 | ID zahtjeva | Opis | Prioritet |
 |--------------|------|------------|

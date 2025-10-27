@@ -40,16 +40,48 @@
 
 
 
-## Ostali zahtjevi
 
-| ID zahtjeva | Opis                                                                                   | Prioritet |
-|--------------|----------------------------------------------------------------------------------------|------------|
-| NF-1.1       | Sustav mora koristiti OAuth 2.0 protokol za autentikaciju i autorizaciju korisnika.    | Visok      |
-| NF-2.1       | Sustav treba omogućiti istovremeni rad do 120 korisnika bez gubitka performansi.       | Visok      |
-| NF-3.1       | Sustav mora biti dostupan veći dio godine, osim u razdobljima planiranog održavanja.   | Visok      |
-| NF-4.1       | Potrebno je osigurati jasnu i potpunu dokumentaciju sustava.                          | Visok      |
-| NF-4.2       | Sustav treba biti dizajniran tako da se lako održava i nadograđuje.                   | Visok      |
-| NF-5.1       | Korisniku mora biti omogućen pristup samo onim resursima za koje ima ovlasti.          | Visok      |
-| NF-5.2       | Sustav treba biti dizajniran na način koji omogućuje jednostavnu i intuitivnu upotrebu.| Visok      |
-| NF-6.3       | Sustav bi se trebao u potpunosti učitati u roku kraćem od 3 sekunde.                   | Srednji      |
+## 🛡️ NF1 – Sigurnosni zahtjevi (Security)
 
+| ID zahtjeva | Opis | Prioritet |
+|--------------|------|------------|
+| **NF-1.1** | Sustav mora koristiti OAuth 2.0 protokol za autentikaciju i autorizaciju korisnika. | Visok |
+| **NF-1.2** | Korisniku mora biti omogućen pristup samo onim resursima za koje ima ovlasti. | Visok |
+| **NF-1.3** | Lozinke korisnika moraju biti pohranjene u kriptiranom obliku (npr. bcrypt). | Visok |
+| **NF-1.4** | Sustav mora automatski odjaviti korisnika nakon određenog vremena neaktivnosti. | Srednji |
+| **NF-1.5** | Sustav mora bilježiti (logirati) sve pokušaje prijave i pristupa zabranjenim resursima. | Visok |
+| **NF-1.6** | Prijenos svih podataka mora se odvijati putem HTTPS protokola. | Visok |
+
+---
+
+## ⚡ NF2 – Performanse (Performance)
+
+| ID zahtjeva | Opis | Prioritet |
+|--------------|------|------------|
+| **NF-2.1** | Sustav treba omogućiti istovremeni rad do 120 korisnika bez gubitka performansi. | Visok |
+| **NF-2.2** | Sustav bi se trebao u potpunosti učitati u roku kraćem od 3 sekunde. | Srednji |
+
+---
+
+## 🔁 NF3 – Pouzdanost i dostupnost (Reliability / Availability)
+
+| ID zahtjeva | Opis | Prioritet |
+|--------------|------|------------|
+| **NF-3.1** | Sustav mora biti dostupan veći dio godine, osim u razdobljima planiranog održavanja. | Visok |
+
+---
+
+## 🧩 NF4 – Održavanje i dokumentacija (Maintainability / Documentation)
+
+| ID zahtjeva | Opis | Prioritet |
+|--------------|------|------------|
+| **NF-4.1** | Potrebno je osigurati jasnu i potpunu dokumentaciju sustava. | Visok |
+| **NF-4.2** | Sustav treba biti dizajniran tako da se lako održava i nadograđuje. | Visok |
+
+---
+
+## 👨‍💻 NF5 – Upotrebljivost (Usability)
+
+| ID zahtjeva | Opis | Prioritet |
+|--------------|------|------------|
+| **NF-5.1** | Sustav treba biti dizajniran na način koji omogućuje jednostavnu i intuitivnu upotrebu. | Visok |

@@ -15,7 +15,7 @@
 | **F-009** | Moguće su interaktivne značajke u sesiji (dijeljenje ekrana, bijela ploča, chat). | Srednji | Dokument zahtjeva | Sve navedene interaktivne značajke su funkcionalne. |
 | **F-010** | Sustav omogućuje instruktoru generiranje sažetka sesije i liste zadataka. | Srednji | Dokument zahtjeva | Instruktor unosi podatke koji se automatski spremaju na profil učenika. |
 | **F-011** | Sustav omogućuje učeniku pregled sažetka sesije i zadataka. | Nizak | Dokument zahtjeva | Učenik na svom profilu može pregledati sažetak sesije. |
-| **F-012** | Sustav omogućuje učenicima pretragu i filtriranje instruktora (po predmetu, cijeni, ocjeni, dostupnosti, formatu i lokaciji). | Visok | Dokument zahtjeva | Pretraga vraća točne rezultate, a filtri uspješno sužavaju listu instruktora. |
+| **F-012** | Sustav omogućuje učenicima pretragu i filtriranje instruktora (po predmetu, cijeni, ocjeni). | Visok | Dokument zahtjeva | Pretraga vraća točne rezultate, a filtri uspješno sužavaju listu instruktora. |
 | **F-013** | Sustav omogućuje učenicima ocjenjivanje i recenziranje instruktora nakon održane sesije. | Srednji | Dokument zahtjeva | Učenik može ocjenjivati i ostaviti recenzije samo za završene sate. |
 | **F-014** | Sustav omogućuje instruktorima kreiranje zadataka/kvizova s različitim tipom pitanja. | Srednji | Dokument zahtjeva | Instruktor može kreirati i spremiti sva pitanja kviza ili zadatke u bazu. |
 | **F-015** | Sustav filtrira zadatke po težini. | Nizak | Dokument zahtjeva | Sustav učeniku predlaže zadatke određene težine ovisno o njegovom uspjehu u rješavanju prethodnih zadataka. |
@@ -48,9 +48,7 @@
 | **NF-1.1** | Sustav mora koristiti OAuth 2.0 protokol za autentikaciju i autorizaciju korisnika. | Visok |
 | **NF-1.2** | Korisniku mora biti omogućen pristup samo onim resursima za koje ima ovlasti. | Visok |
 | **NF-1.3** | Lozinke korisnika moraju biti pohranjene u kriptiranom obliku (npr. bcrypt). | Visok |
-| **NF-1.4** | Sustav mora automatski odjaviti korisnika nakon određenog vremena neaktivnosti. | Srednji |
-| **NF-1.5** | Sustav mora bilježiti (logirati) sve pokušaje prijave i pristupa zabranjenim resursima. | Visok |
-| **NF-1.6** | Prijenos svih podataka mora se odvijati putem HTTPS protokola. | Visok |
+| **NF-1.4** | Prijenos svih podataka mora se odvijati putem HTTPS protokola. | Visok |
 
 ---
 

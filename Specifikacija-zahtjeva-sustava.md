@@ -6,7 +6,6 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 
 
 ## Use Cases: Opis obrazaca uporabe
-
 ### UC1: Plaćanje rezerviranih satova
 **Glavni sudionik:** Učenik  
 **Cilj:** Izvršiti plaćanje rezerviranih instrukcija  

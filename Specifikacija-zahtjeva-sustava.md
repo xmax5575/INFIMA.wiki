@@ -246,6 +246,10 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 2. Datoteka se šalje na S3 pohranu.  
 3. Sustav sprema poveznicu u bazu podataka.  
 
-**##Diagram obrazaca uporabe**
+---
 
+###Diagram obrazaca uporabe
+
+---
 <img width="629" height="591" alt="Progi2" src="https://github.com/user-attachments/assets/2eea93c1-6c2a-4580-a250-869c98db3fd8" />
+---

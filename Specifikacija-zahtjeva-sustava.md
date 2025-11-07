@@ -1,4 +1,4 @@
-![alt](url)# 3. Specifikacija zahtjeva sustava
+# 3. Specifikacija zahtjeva sustava
 
 ## 3.1. Uvod
 Ova sekcija opisuje funkcionalne zahtjeve sustava za platformu za online instrukcije.  
@@ -251,4 +251,4 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 ### Diagram obrazaca uporabe
 
 ---
-<img width="629" height="591" alt="Progi2" src="https://github.com/user-attachments/assets/2eea93c1-6c2a-4580-a250-869c98db3fd8" />
+<img width="629" height="591" alt="Progi2" src="https://github.com/user-attachments/assets/2eea93c1-6c2a-4580-a250-869c98db3fd8" style="border:2px solid black;" />

@@ -269,4 +269,5 @@ Funkcionalnost instrukota i admina.
 ---
 
 
-<img width="827" height="1242" alt="sek1" src="https://github.com/user-attachments/assets/cf0ca0af-451f-41c3-91a3-8684d86aaab1" />
+<img width="827" height="1242" alt="sek2" src="https://github.com/user-attachments/assets/3a75fb92-939d-436c-910e-02b61ea28c9e" />
+

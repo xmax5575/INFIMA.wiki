@@ -267,7 +267,10 @@ Funkcionalnost instrukota i admina.
 
 
 ---
-
+### UC3: Registracija i prijava korisnika:
 
 <img width="827" height="1242" alt="sek2" src="https://github.com/user-attachments/assets/3a75fb92-939d-436c-910e-02b61ea28c9e" />
 
+### UC1: Plaćanje rezerviranih satova
+
+<img width="1088" height="758" alt="sek3" src="https://github.com/user-attachments/assets/723533ae-21df-4009-9029-ef3e68b9226e" />

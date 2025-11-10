@@ -276,3 +276,9 @@ Funkcionalnost instrukota i admina.
 ### UC1: Plaćanje rezerviranih satova
 
 <img width="1088" height="758" alt="sek3" src="https://github.com/user-attachments/assets/723533ae-21df-4009-9029-ef3e68b9226e" />
+
+---
+
+### UC5: Integracija kalendara dostupnosti
+
+<img width="1323" height="610" alt="sek4" src="https://github.com/user-attachments/assets/a3567e3b-dd81-42e1-83a2-20d517aaade0" />

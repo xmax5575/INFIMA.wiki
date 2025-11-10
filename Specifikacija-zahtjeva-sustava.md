@@ -281,4 +281,5 @@ Funkcionalnost instrukota i admina.
 
 ### UC5: Integracija kalendara dostupnosti
 
-<img width="1323" height="610" alt="sek4" src="https://github.com/user-attachments/assets/a3567e3b-dd81-42e1-83a2-20d517aaade0" />
+<img width="1323" height="610" alt="sad" src="https://github.com/user-attachments/assets/f9d5009f-bfd1-48f7-9c80-c3ced08a9f6e" />
+

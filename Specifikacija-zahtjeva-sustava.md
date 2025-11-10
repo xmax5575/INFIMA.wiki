@@ -251,7 +251,6 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 ### Diagram obrazaca uporabe
 
 ---
-<div style="border:2px solid black; display:inline-block; padding:4px;">
-  <img width="629" height="591" alt="Progi2" src="https://github.com/user-attachments/assets/2eea93c1-6c2a-4580-a250-869c98db3fd8" />
-</div>
+
+<img width="736" height="613" alt="progi-uml" src="https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4" />
 

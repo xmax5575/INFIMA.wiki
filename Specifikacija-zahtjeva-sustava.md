@@ -275,7 +275,7 @@ Funkcionalnost instrukota i admina.
 
 ### UC1: Plaćanje rezerviranih satova
 
-<img width="1088" height="758" alt="sek3" src="https://github.com/user-attachments/assets/723533ae-21df-4009-9029-ef3e68b9226e" />
+<img width="1087" height="758" alt="s" src="https://github.com/user-attachments/assets/4a7f7b13-74d8-4e85-aa98-d22d6c20e3db" />
 
 ---
 

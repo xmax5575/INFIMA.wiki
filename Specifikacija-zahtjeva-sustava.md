@@ -253,6 +253,7 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 ---
 
 <img width="736" height="613" alt="progi-uml" src="https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4" />
+
 Funkcionalnost gosta i ucenika.
 
 

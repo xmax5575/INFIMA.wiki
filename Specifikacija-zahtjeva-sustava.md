@@ -255,7 +255,11 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 <img width="736" height="613" alt="progi-uml" src="https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4" />
 Funkcionalnost gosta i ucenika.
 
+
+
 ---
 
+
 <img width="755" height="633" alt="Diagram zonder titel drawio" src="https://github.com/user-attachments/assets/5b6f8ebf-a22e-4e4e-a90c-b3f960490f02" />
+
 Funkcionalnost instrukota i admina.

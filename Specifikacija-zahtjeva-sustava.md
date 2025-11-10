@@ -264,3 +264,9 @@ Funkcionalnost gosta i ucenika.
 <img width="755" height="633" alt="Diagram zonder titel drawio" src="https://github.com/user-attachments/assets/5b6f8ebf-a22e-4e4e-a90c-b3f960490f02" />
 
 Funkcionalnost instrukota i admina.
+
+
+---
+
+
+<img width="827" height="1242" alt="sek1" src="https://github.com/user-attachments/assets/cf0ca0af-451f-41c3-91a3-8684d86aaab1" />

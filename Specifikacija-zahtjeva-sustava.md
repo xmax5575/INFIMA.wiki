@@ -287,6 +287,6 @@ Funkcionalnost instrukota i admina.
 
 ### UC13: Ocjenjivanje i recenziranje instruktora
 
-<img width="1145" height="562" alt="znas" src="https://github.com/user-attachments/assets/96be2219-b561-4f43-b02b-6e92d83b372f" />
+<img width="1145" height="562" alt="je" src="https://github.com/user-attachments/assets/a34ef4c9-dba3-4453-90db-506358512876" />
 
 ---

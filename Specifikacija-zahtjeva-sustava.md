@@ -290,3 +290,27 @@ Funkcionalnost instrukota i admina.
 <img width="1145" height="562" alt="je" src="https://github.com/user-attachments/assets/a34ef4c9-dba3-4453-90db-506358512876" />
 
 ---
+### Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
+
+| Use-Case ID | Ime Use-Casea | Funkcionalni zahtjevi |
+|--------------|----------------|------------------------|
+| UC1 | Plaćanje rezerviranih satova | F-001 |
+| UC2 | Rezervacija termina instrukcija | F-002 |
+| UC3 | Registracija i prijava korisnika | F-003 |
+| UC4 | Prikaz javnog profila instruktora | F-004 |
+| UC5 | Integracija kalendara dostupnosti | F-005 |
+| UC6 | Oglašavanje termina instrukcija | F-006 |
+| UC7 | Uređivanje korisničkog profila | F-007 |
+| UC8 | Pokretanje online sesije | F-008 |
+| UC9 | Interaktivne značajke u sesiji | F-009 |
+| UC10 | Generiranje sažetka sesije | F-010 |
+| UC11 | Pregled sažetka sesije | F-011 |
+| UC12 | Pretraga i filtriranje instruktora | F-012 |
+| UC13 | Ocjenjivanje i recenziranje instruktora | F-013 |
+| UC14 | Kreiranje zadataka i kvizova | F-014 |
+| UC15 | Filtriranje zadataka po težini | F-015 |
+| UC16 | Upravljanje korisničkim profilima | F-016 |
+| UC17 | Praćenje analitike sustava | F-017 |
+| UC18 | Upravljanje recenzijama | F-018 |
+| UC19 | Slanje notifikacija | F-019 |
+| UC20 | Pohrana datoteka na S3-kompatibilni servis | F-020 |

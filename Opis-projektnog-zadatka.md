@@ -13,11 +13,17 @@ Plaćanje se može izvršiti online putem bankovne uplate, kreditnih kartica ili
 
 U nastavku je prikazana stranica za prijavu:
 
-<img width="1440" height="814" alt="Scherm­afbeelding 2025-11-11 om 10 45 38" src="https://github.com/user-attachments/assets/04c8b681-796c-405d-8803-075a78e2d15b" />
+<div style="border: 1px solid #ccc; padding: 4px; width: fit-content;">
+  <img width="1440" height="814" alt="Scherm­afbeelding 2025-11-11 om 10 45 38"
+       src="https://github.com/user-attachments/assets/04c8b681-796c-405d-8803-075a78e2d15b" />
+</div>
 
 U nastavku je prikazan pokušaj zakaz termina:
 
-<img width="1440" height="813" alt="Scherm­afbeelding 2025-11-11 om 10 52 48" src="https://github.com/user-attachments/assets/673bc078-5256-4cb1-a47b-d94da74fc397" />
+<div style="border: 1px solid #ccc; padding: 4px; width: fit-content;">
+  <img width="1440" height="813" alt="Scherm­afbeelding 2025-11-11 om 10 52 48"
+       src="https://github.com/user-attachments/assets/673bc078-5256-4cb1-a47b-d94da74fc397" />
+</div>
 
 ### U sustavu postoje tri osnovne uloge:
 

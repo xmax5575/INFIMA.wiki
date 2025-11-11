@@ -4,7 +4,6 @@ Platforma omogućuje jednostavno pretraživanje instruktora, rezervaciju termina
 Sustav je namijenjen učenicima različitih uzrasta i razina znanja, kao i instruktorima koji žele profesionalno nuditi svoje usluge putem modernog digitalnog okruženja.
 
 Drugi primjer rješenja je web aplikacija: „[https://www.nauči.hr/“](https://www.nauci.hr/). 
-ChatGPT zei:
 
 Platforma nauči.hr nudi širok spektar online instrukcija prilagođenih učenicima osnovnih i srednjih škola, kao i studentima fakulteta. Uz redovite instrukcije, stranica omogućuje i pomoć pri učenju te pripreme za državnu maturu. Proces rezervacije termina je jednostavan — korisnik odabire željeni predmet, instruktora i slobodan termin te rezervaciju obavlja izravno putem internetske platforme.
 

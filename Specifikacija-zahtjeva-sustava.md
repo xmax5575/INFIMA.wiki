@@ -252,44 +252,50 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 
 ---
 
-<img width="736" height="613" alt="progi-uml" src="https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4" />
-
-Funkcionalnost gosta i ucenika.
-
-
+| ![progi-uml](https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4) |
+|:--:|
+| **Slika 1.1:** Funkcionalnost gosta i učenika |
 
 ---
 
-
-<img width="755" height="633" alt="Diagram zonder titel drawio" src="https://github.com/user-attachments/assets/5b6f8ebf-a22e-4e4e-a90c-b3f960490f02" />
-
-Funkcionalnost instrukota i admina.
-
+| ![Diagram zonder titel drawio](https://github.com/user-attachments/assets/5b6f8ebf-a22e-4e4e-a90c-b3f960490f02) |
+|:--:|
+| **Slika 1.2:** Funkcionalnost instruktora i admina |
 
 ---
-### UC3: Registracija i prijava korisnika:
 
-<img width="827" height="1242" alt="sek2" src="https://github.com/user-attachments/assets/3a75fb92-939d-436c-910e-02b61ea28c9e" />
+### UC3: Registracija i prijava korisnika
+
+| ![sek2](https://github.com/user-attachments/assets/3a75fb92-939d-436c-910e-02b61ea28c9e) |
+|:--:|
+| **Slika 1.3:** Sekvencijski dijagram registracije i prijave korisnika |
 
 ---
 
 ### UC1: Plaćanje rezerviranih satova
 
-<img width="1087" height="758" alt="s" src="https://github.com/user-attachments/assets/4a7f7b13-74d8-4e85-aa98-d22d6c20e3db" />
+| ![s](https://github.com/user-attachments/assets/4a7f7b13-74d8-4e85-aa98-d22d6c20e3db) |
+|:--:|
+| **Slika 1.4:** Dijagram procesa plaćanja rezerviranih satova |
 
 ---
 
 ### UC5: Integracija kalendara dostupnosti
 
-<img width="1323" height="610" alt="Diagram zonder titel drawio (1)" src="https://github.com/user-attachments/assets/7e922bef-dee6-4b07-ab2b-b2ec7802f3c2" />
+| ![Diagram zonder titel drawio (1)](https://github.com/user-attachments/assets/7e922bef-dee6-4b07-ab2b-b2ec7802f3c2) |
+|:--:|
+| **Slika 1.5:** Dijagram integracije kalendara dostupnosti |
 
 ---
 
 ### UC13: Ocjenjivanje i recenziranje instruktora
 
-<img width="1145" height="562" alt="je" src="https://github.com/user-attachments/assets/a34ef4c9-dba3-4453-90db-506358512876" />
+| ![je](https://github.com/user-attachments/assets/a34ef4c9-dba3-4453-90db-506358512876) |
+|:--:|
+| **Slika 1.6:** Dijagram ocjenjivanja i recenziranja instruktora |
 
 ---
+
 ### Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
 
 | Use-Case ID | Ime Use-Casea | Funkcionalni zahtjevi |

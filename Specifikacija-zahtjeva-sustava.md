@@ -250,19 +250,19 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 
 ### Diagram obrazaca uporabe
 
----
+
 
 | ![progi-uml](https://github.com/user-attachments/assets/5b92f31e-fdcf-4f17-9df0-8e5c56cd6cc4) |
 |:--:|
 | **Slika 1.1:** Funkcionalnost gosta i učenika |
 
----
+
 
 | ![Diagram zonder titel drawio](https://github.com/user-attachments/assets/5b6f8ebf-a22e-4e4e-a90c-b3f960490f02) |
 |:--:|
 | **Slika 1.2:** Funkcionalnost instruktora i admina |
 
----
+
 
 ### UC3: Registracija i prijava korisnika
 
@@ -270,7 +270,7 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 |:--:|
 | **Slika 1.3:** Sekvencijski dijagram registracije i prijave korisnika |
 
----
+
 
 ### UC1: Plaćanje rezerviranih satova
 
@@ -278,7 +278,7 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 |:--:|
 | **Slika 1.4:** Dijagram procesa plaćanja rezerviranih satova |
 
----
+
 
 ### UC5: Integracija kalendara dostupnosti
 
@@ -286,7 +286,7 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 |:--:|
 | **Slika 1.5:** Dijagram integracije kalendara dostupnosti |
 
----
+
 
 ### UC13: Ocjenjivanje i recenziranje instruktora
 
@@ -294,7 +294,7 @@ Cilj je definirati ključne funkcionalnosti koje omogućuju učenicima i instruk
 |:--:|
 | **Slika 1.6:** Dijagram ocjenjivanja i recenziranja instruktora |
 
----
+
 
 ### Provjera uključenosti ključnih funkcionalnosti u obrasce uporabe
 

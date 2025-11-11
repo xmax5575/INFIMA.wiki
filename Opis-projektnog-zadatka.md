@@ -12,8 +12,12 @@ Osim standardnih instrukcija, ova platforma u svojoj ponudi ima i tečajeve za s
 Plaćanje se može izvršiti online putem bankovne uplate, kreditnih kartica ili PayPal-a, a instrukcije se održavaju isključivo online, koristeći platforme kao što su Zoom ili Google Meet. Instruktori su većinom studenti, što omogućuje prilagodljiv i prijateljski pristup učenju, s naglaskom na fleksibilnost i učinkovitost u radu s učenicima.
 
 U nastavku je prikazana stranica za prijavu:
+
 <img width="1440" height="814" alt="Scherm­afbeelding 2025-11-11 om 10 45 38" src="https://github.com/user-attachments/assets/04c8b681-796c-405d-8803-075a78e2d15b" />
 
+U nastavku je prikazan pokušaj zakaz termina:
+
+<img width="1440" height="813" alt="Scherm­afbeelding 2025-11-11 om 10 52 48" src="https://github.com/user-attachments/assets/673bc078-5256-4cb1-a47b-d94da74fc397" />
 
 ### U sustavu postoje tri osnovne uloge:
 

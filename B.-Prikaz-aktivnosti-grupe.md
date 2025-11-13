@@ -18,7 +18,7 @@ Teme sastanka:
 
 * Dogovor o kanalima komunikacije (WhatsApp, Discord, Teams)
 
-⸻
+---
 
 PROGI – SASTANAK 2
 

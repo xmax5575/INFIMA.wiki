@@ -2,7 +2,7 @@ PROGI – SASTANAK 1
 
 Datum: 16.10.2025
 
-Prisustvovali: Noa, Fabo, Matija, Lucija, Marija, Karlo, Max
+Prisustvovali: Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 Teme sastanka:
 
@@ -24,7 +24,7 @@ PROGI – SASTANAK 2
 
 Datum: 31.10.2025
 
-Prisustvovali: Noa, Fabo, Matija, Lucija, Marija, Karlo, Max
+Prisustvovali: Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 Teme sastanka:
 * Dogovor o izradi login funkcionalnosti i oglašavanju termina

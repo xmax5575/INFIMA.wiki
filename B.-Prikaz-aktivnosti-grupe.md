@@ -5,17 +5,18 @@ Datum: 16.10.2025
 Prisustvovali: Noa, Fabo, Matija, Lucija, Marija, Karlo, Max
 
 Teme sastanka:
-	- Podjela zadataka i uloga unutar tima
 
-	- Definiranje odgovornosti za pojedine funkcionalnosti (frontend, backend, baza podataka, dokumentacija)
+* Podjela zadataka i uloga unutar tima
 
-	- Dogovor o korištenju GitHub-a za pohranu koda i verzioniranje
+* Definiranje odgovornosti za pojedine funkcionalnosti (frontend, backend, baza podataka, dokumentacija)
 
-	- Naglašena potreba za suradnjom između članova tima (frontend-backend-baza povezanost)
+* Dogovor o korištenju GitHub-a za pohranu koda i verzioniranje
 
-	- Odabir tehnologija: React (frontend), Django (backend), PostgreSQL (baza podataka)
+* Naglašena potreba za suradnjom između članova tima (frontend-backend-baza povezanost)
 
-	- Dogovor o kanalima komunikacije (WhatsApp, Discord, Teams)
+* Odabir tehnologija: React (frontend), Django (backend), PostgreSQL (baza podataka)
+
+* Dogovor o kanalima komunikacije (WhatsApp, Discord, Teams)
 
 ⸻
 
@@ -26,10 +27,10 @@ Datum: 31.10.2025
 Prisustvovali: Noa, Fabo, Matija, Lucija, Marija, Karlo, Max
 
 Teme sastanka:
-	- Dogovor o izradi login funkcionalnosti i oglašavanju termina
+* Dogovor o izradi login funkcionalnosti i oglašavanju termina
 
-	- Nova, općenitija podjela po segmentima projekta (frontend, backend, baza podataka, dokumentacija)
+* Nova, općenitija podjela po segmentima projekta (frontend, backend, baza podataka, dokumentacija)
 
-	- Definiranje podataka potrebnih za registraciju (ime, prezime, email, lozinka, tip korisnika – instruktor/učenik)
+* Definiranje podataka potrebnih za registraciju (ime, prezime, email, lozinka, tip korisnika – instruktor/učenik)
 
-	- Poticanje veće suradnje između članova tima i bolja integracija sustava
+* Poticanje veće suradnje između članova tima i bolja integracija sustava

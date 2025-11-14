@@ -35,8 +35,13 @@ Teme sastanka:
 
 * Poticanje veće suradnje između članova tima i bolja integracija sustava
 
+——-
 
 PROGI – SASTANAK 3
+
+Datum: 07.11.2025
+
+Prisustvovali: Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 Tema sastanka
 Dogovor oko podjele zadataka za prvi deployment.

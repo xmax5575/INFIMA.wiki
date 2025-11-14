@@ -35,7 +35,6 @@ Teme sastanka:
 
 * Poticanje veće suradnje između članova tima i bolja integracija sustava
 
-——-
 
 PROGI – SASTANAK 3
 

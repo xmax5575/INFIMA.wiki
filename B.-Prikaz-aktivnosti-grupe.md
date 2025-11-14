@@ -36,21 +36,21 @@ Teme sastanka:
 * Poticanje veće suradnje između članova tima i bolja integracija sustava
 
 
-# PROGI – SASTANAK 3
+PROGI – SASTANAK 3
 
-## Tema sastanka
+Tema sastanka
 Dogovor oko podjele zadataka za prvi deployment.
 
-## Podjela zadataka
+ Podjela zadataka
 
-- **Marija** – napraviti modele i deployati bazu na Supabase + izraditi dijagram baze  
-- **Lucija** – napraviti frontend za prikaz termina i pripadajuće home stranice za učenika i instruktora + opis arhitekture  
-- **Fabo** – napraviti viewove (rute) i serializere za prijenos podataka o terminima iz baze prema frontendu  
-- **Karlo** – napraviti da se točni podaci prikazuju na karticama termina + dijagram razreda, opis arhitekture na visokoj razini i objašnjenje odabira arhitekture  
-- **Matija** – deployati frontend na Vercel  
-- **Noa** – pobrinuti se za dokumentaciju  
-- **Max** – deployati backend na Render + zadavanje zadataka i uređivanje brancheva na Gitu  
-- **Svi** – review i komentari na kod
+- Marija – napraviti modele i deployati bazu na Supabase + izraditi dijagram baze  
+- Lucija – napraviti frontend za prikaz termina i pripadajuće home stranice za učenika i instruktora + opis arhitekture  
+- Fabo – napraviti viewove (rute) i serializere za prijenos podataka o terminima iz baze prema frontendu  
+- Karlo – napraviti da se točni podaci prikazuju na karticama termina + dijagram razreda, opis arhitekture na visokoj razini i objašnjenje odabira arhitekture  
+- Matija – deployati frontend na Vercel  
+- Noa – pobrinuti se za dokumentaciju  
+- Max – deployati backend na Render + zadavanje zadataka i uređivanje brancheva na Gitu  
+- Svi – review i komentari na kod
 
 ## Svrha sastanka
 Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svatko pobrine za svoj dio posla vezan uz deployment **verzije 1.0.0 INFIMA-e**, koja uključuje:

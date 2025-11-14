@@ -8,7 +8,7 @@
 | 0.6  | Napravljen popis obrazaca uporabe          | Noa Topić                                     | 10.11.2024.    |
 | 0.7  | Napravljeni dijagrami obrazaca uporabe     | Noa Topić                                     | 10.11.2024.    |
 | 0.8  | Napravljeni i dodani sekvencijski dijagrami | Noa Topić                                    | 11.11.2024.    |
-| 0.9  | Napravljene tablice baze podataka i opis tablica i ER dijagram| Marija Dundović, Matija                          | 12.11.2024.    |
+| 0.9  | Napravljene tablice baze podataka i opis tablica i ER dijagram| Marija Dundović, Matija Bürgler                         | 12.11.2024.    |
 | 1.0  | Napravljen dijagram razreda                | Karlo Krstić                                  | 13.11.2024.    |
 | 1.1  | Napravljena prikaz aktivnosti grupe        | Noa Topić                                     | 14.11.2024.    |
 | 1.2  | Napravljena dnevnik promjena dokumentacije | Noa Topić                                     | 14.11.2024.    |

@@ -26,7 +26,7 @@
 | 1.6    | Dodane "Korištene tehnologije i alati"                                | Noa Topic        | 16.01.2025.      |
 | 1.7    | Izmijenjeni detalji popisa korištenih alata i tehnologija             | Noa Topic        | 16.01.2025.      |
 | 1.8    | Dodavanje ključnih izazova i rješenja                                 | Noa Topic        | 16.01.2025.      |
-| 1.9    | Dodavanje opisa instalacije u uputama za puštanje u pogon             | Noa Topic        | 17.01.2025.      |
+| 1.9    | Dodavanje opisa instalacije u uputama za puštanje u pogon             | Karlo Krstic        | 17.01.2025.      |
 | 2.0    | Dodavanje opisa slikama u uputama za puštanje u pogon                 | Noa Topic        | 17.01.2025.      |
 | 2.1    | Napravljeni testovi za ispitivanje komponenti i sustava               | Noa Topic        | 18.01.2025.      |
 | 2.2    | Unos sadržaja pod točku "Ispitivanje komponenti"                      | Noa Topic        | 19.01.2025.      |

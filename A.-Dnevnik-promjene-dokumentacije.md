@@ -1,3 +1,5 @@
+# Prvi ciklus
+
 | Rev. | Opis promjene/dodatka                        | Autori                                        | Datum           |
 |------|---------------------------------------------|-----------------------------------------------|----------------|
 | 0.1  | Napravljen template i Github                | Max Matišić                                   | 23.10.2024.    |
@@ -13,3 +15,23 @@
 | 1.1  | Napravljena prikaz aktivnosti grupe        | Noa Topić                                     | 14.11.2024.    |
 | 1.2  | Napravljena dnevnik promjena dokumentacije | Noa Topić                                     | 14.11.2024.    |
 
+
+# Drugi ciklus
+
+| Rev. | Opis promjene/dodatka                                                                | Autor            | Datum            |
+|--------|----------------------------------------------------------------------|------------------|------------------|
+| 1.4    | Dodan dijagram stanja i njegov opis                                   | Noa Topic        | 11.01.2025.      |
+| 1.5    | Dodan dijagram aktivnosti i njegov opis                               | Noa Topic        | 11.01.2025.      |
+| 1.6    | Dodani dijagrami komponenata i razmještaja te njihov opis             | Noa Topic i Karlo Krstic       | 14.01.2025.      |
+| 2.2    | Dodane "Korištene tehnologije i alati"                                | Noa Topic        | 16.01.2025.      |
+| 2.4    | Izmijenjeni detalji popisa korištenih alata i tehnologija             | Noa Topic        | 16.01.2025.      |
+| 2.6    | Dodavanje ključnih izazova i rješenja                                 | Noa Topic        | 16.01.2025.      |
+| 1.7    | Dodavanje opisa instalacije u uputama za puštanje u pogon             | Noa Topic        | 17.01.2025.      |
+| 2.0    | Dodavanje opisa slikama u uputama za puštanje u pogon                 | Noa Topic        | 17.01.2025.      |
+| 2.7    | Napravljeni testovi za ispitivanje komponenti i sustava               | Noa Topic        | 18.01.2025.      |
+| 2.5    | Unos sadržaja pod točku "Ispitivanje komponenti"                      | Noa Topic        | 19.01.2025.      |
+| 2.9    | Formatiranje slika i sadržaja na Wikiu                                | Noa Topic        | 20.01.2025.      |
+| 2.8    | Testovi za ispitivanje sustava dodani na wiki                         | Noa Topic        | 21.01.2025.      |
+| 3.0    | Popunjavanje uputa za puštanje u pogon                                | Noa Topic        | 21.01.2025.      |
+| 3.1    | Dodavanje dijagrama pregleda promjena                                 | Noa Topic        | 22.01.2025.      |
+| 2.1    | Ažuriranje dnevnika sastajanja                                        | Noa Topic        | 22.01.2025.      |

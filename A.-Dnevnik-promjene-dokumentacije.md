@@ -20,18 +20,18 @@
 
 | Rev. | Opis promjene/dodatka                                                                | Autor            | Datum            |
 |--------|----------------------------------------------------------------------|------------------|------------------|
-| 1.4    | Dodan dijagram stanja i njegov opis                                   | Noa Topic        | 11.01.2025.      |
-| 1.5    | Dodan dijagram aktivnosti i njegov opis                               | Noa Topic        | 11.01.2025.      |
-| 1.6    | Dodani dijagrami komponenata i razmještaja te njihov opis             | Noa Topic i Karlo Krstic       | 14.01.2025.      |
-| 2.2    | Dodane "Korištene tehnologije i alati"                                | Noa Topic        | 16.01.2025.      |
-| 2.4    | Izmijenjeni detalji popisa korištenih alata i tehnologija             | Noa Topic        | 16.01.2025.      |
-| 2.6    | Dodavanje ključnih izazova i rješenja                                 | Noa Topic        | 16.01.2025.      |
-| 1.7    | Dodavanje opisa instalacije u uputama za puštanje u pogon             | Noa Topic        | 17.01.2025.      |
+| 1.3    | Dodan dijagram stanja i njegov opis                                   | Noa Topic        | 11.01.2025.      |
+| 1.4    | Dodan dijagram aktivnosti i njegov opis                               | Noa Topic        | 11.01.2025.      |
+| 1.5    | Dodani dijagrami komponenata i razmještaja te njihov opis             | Noa Topic i Karlo Krstic       | 14.01.2025.      |
+| 1.6    | Dodane "Korištene tehnologije i alati"                                | Noa Topic        | 16.01.2025.      |
+| 1.7    | Izmijenjeni detalji popisa korištenih alata i tehnologija             | Noa Topic        | 16.01.2025.      |
+| 1.8    | Dodavanje ključnih izazova i rješenja                                 | Noa Topic        | 16.01.2025.      |
+| 1.9    | Dodavanje opisa instalacije u uputama za puštanje u pogon             | Noa Topic        | 17.01.2025.      |
 | 2.0    | Dodavanje opisa slikama u uputama za puštanje u pogon                 | Noa Topic        | 17.01.2025.      |
-| 2.7    | Napravljeni testovi za ispitivanje komponenti i sustava               | Noa Topic        | 18.01.2025.      |
-| 2.5    | Unos sadržaja pod točku "Ispitivanje komponenti"                      | Noa Topic        | 19.01.2025.      |
-| 2.9    | Formatiranje slika i sadržaja na Wikiu                                | Noa Topic        | 20.01.2025.      |
-| 2.8    | Testovi za ispitivanje sustava dodani na wiki                         | Noa Topic        | 21.01.2025.      |
-| 3.0    | Popunjavanje uputa za puštanje u pogon                                | Noa Topic        | 21.01.2025.      |
-| 3.1    | Dodavanje dijagrama pregleda promjena                                 | Noa Topic        | 22.01.2025.      |
-| 2.1    | Ažuriranje dnevnika sastajanja                                        | Noa Topic        | 22.01.2025.      |
+| 2.1    | Napravljeni testovi za ispitivanje komponenti i sustava               | Noa Topic        | 18.01.2025.      |
+| 2.2    | Unos sadržaja pod točku "Ispitivanje komponenti"                      | Noa Topic        | 19.01.2025.      |
+| 2.3    | Formatiranje slika i sadržaja na Wikiu                                | Noa Topic        | 20.01.2025.      |
+| 2.4    | Testovi za ispitivanje sustava dodani na wiki                         | Noa Topic        | 21.01.2025.      |
+| 2.5    | Popunjavanje uputa za puštanje u pogon                                | Noa Topic        | 21.01.2025.      |
+| 2.6    | Dodavanje dijagrama pregleda promjena                                 | Noa Topic        | 22.01.2025.      |
+| 2.7    | Ažuriranje dnevnika sastajanja                                        | Noa Topic        | 22.01.2025.      |

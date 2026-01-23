@@ -140,3 +140,9 @@
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
 | Backend |  |  |  | 4 |  |  |  |
 | Frontend |  |  |  | 100 |  |  |  |
+
+
+## Dijagram commitova
+
+<img width="896" height="454" alt="image" src="https://github.com/user-attachments/assets/ae1ddd31-5b79-4e43-a0e8-8121ba5be913" />
+

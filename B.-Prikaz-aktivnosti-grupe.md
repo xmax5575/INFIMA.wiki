@@ -144,5 +144,6 @@
 
 ## Dijagram commitova
 
-<img width="896" height="454" alt="image" src="https://github.com/user-attachments/assets/ae1ddd31-5b79-4e43-a0e8-8121ba5be913" />
+| <img width="896" height="454" alt="image" src="https://github.com/user-attachments/assets/ae1ddd31-5b79-4e43-a0e8-8121ba5be913" /> |
+| <img width="895" height="453" alt="image" src="https://github.com/user-attachments/assets/02f2db5c-fe81-4b1f-b8f2-5bdd3788bb3b" /> |
 

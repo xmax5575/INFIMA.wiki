@@ -74,16 +74,6 @@
 - Definiranje prioriteta za sljedeću fazu razvoja
 - Dodjela novih zadataka članovima tima
 
-### Podjela zadataka:
-
-- **Marija** – dorada baze podataka i optimizacija upita
-- **Lucija** – unaprjeđenje korisničkog sučelja i responzivnosti frontenda
-- **Fabijan** – proširenje backend funkcionalnosti i dorada API ruta
-- **Karlo** – provjera ispravnosti prikaza podataka na frontend komponentama
-- **Matija** – konfiguracija environment varijabli i testiranje produkcijskog frontenda
-- **Noa** – ažuriranje dokumentacije
-- **Max** – nadzor nad backend deployom i code review
-
 ---
 
 ## PROGI – SASTANAK 5
@@ -98,15 +88,7 @@
 - Dogovor oko rješavanja bugova
 - Planiranje završnih funkcionalnosti
 
-### Zaključci i zadaci:
 
-- **Lucija** – ispravci UI problema i završno testiranje
-- **Fabijan** – rješavanje bugova u API-ju i poboljšanje error handlinga
-- **Marija** – provjera konzistentnosti podataka u bazi
-- **Karlo** – provjera korisničkih interakcija i prikaza podataka
-- **Matija** – ponovno deployanje frontenda
-- **Max** – deploy backend izmjena i provjera stabilnosti
-- **Noa** – kontinuirano ažuriranje dokumentacije
 
 ---
 
@@ -122,15 +104,6 @@
 - Dogovor oko završne dokumentacije
 - Završni code review
 
-### Završni zadaci:
-
-- **Noa** – finalizacija dokumentacije
-- **Lucija** – završna provjera frontenda i UX-a
-- **Fabijan** – završna provjera backend logike i API-ja
-- **Marija** – završna provjera baze podataka
-- **Karlo** – završni pregled arhitekture i dijagrama
-- **Matija** – provjera produkcijskog frontenda na Vercelu
-- **Max** – završna provjera backend deploya i Git repozitorija
 
 
 ## Svrha sastanka

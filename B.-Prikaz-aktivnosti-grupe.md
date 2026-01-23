@@ -119,8 +119,8 @@
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici | 2 |  |  |  |  |  |  |
-| Arhitektura i dizajn sustava | 3 |  |  |  |  | 3 | 3 |
-| Baza podataka |  |  | 6 |  | 15 |  |  |
+| Arhitektura i dizajn sustava | 3 | 5 |  |  |  | 3 | 3 |
+| Baza podataka |  | 2 | 6 |  | 15 |  |  |
 | Dijagram razreda | 2 |  |  |  |  | 4 |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 5 |  |  |  |  |  |  |
@@ -133,12 +133,12 @@
 | Dnevnik sastajanja | 2 |  |  |  |  |  |  |
 | Popis literature | 1 |  |  |  |  |  |  |
 | Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
-| Istraživanje informacija i tehnologija |  |  |  |  |  | 4 | 5 |
+| Istraživanje informacija i tehnologija |  | 4 |  |  |  | 4 | 5 |
 | Deployment |  |  | 5 |  |  |  | 25 |
 | Izrada baze podataka |  |  | 3 |  | 7 |  |  |
-| Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
-| Ispitivanje komponenti i sustava | 5 |  |  |  |  | 3 | 5 |
-| Backend |  |  | 15 | 4 | 60 | 65 | 55 |
+| Spajanje s bazom podataka |  | 5 |  |  | 5 |  |  |
+| Ispitivanje komponenti i sustava | 5 | 2 |  |  |  | 3 | 5 |
+| Backend |  | 60 | 15 | 4 | 60 | 65 | 55 |
 | Frontend |  |  | 40 | 100 |  | 2 | 35 |
 
 

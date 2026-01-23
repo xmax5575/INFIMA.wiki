@@ -138,7 +138,7 @@
 | Izrada baze podataka |  |  | 3 |  | 7 |  |  |
 | Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  | 3 | 5 |
-| Backend |  |  | 15 | 4 | 60 | 65 | 65 |
+| Backend |  |  | 15 | 4 | 60 | 65 | 55 |
 | Frontend |  |  | 40 | 100 |  | 2 | 35 |
 
 

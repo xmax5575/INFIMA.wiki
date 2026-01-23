@@ -112,7 +112,7 @@
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2 |  | 2 | 2 | 1 |  |  |
+| Funkcionalni zahtjevi | 2 |  |  | 2 | 1 |  |  |
 | Ostali zahtjevi | 2 |  |  |  |  |  |  |
 | Dizajn aplikacije |  |  | 4 | 6 |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
@@ -138,7 +138,7 @@
 | Izrada baze podataka |  |  | 3 |  | 7 |  |  |
 | Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
-| Backend |  |  |  | 4 | 60 |  |  |
+| Backend |  |  | 10 | 4 | 60 |  |  |
 | Frontend |  |  | 40 | 100 |  |  |  |
 
 

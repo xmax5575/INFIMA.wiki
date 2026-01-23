@@ -119,9 +119,9 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2 |  |  |  |  |  |  |
+| Funkcionalni zahtjevi | 2 |  |  | 2 |  |  |  |
 | Ostali zahtjevi | 2 |  |  |  |  |  |  |
-| Dizajn aplikacije |  |  |  |  |  |  |  |
+| Dizajn aplikacije |  |  |  | 6 |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
@@ -145,5 +145,5 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 | Izrada baze podataka |  |  |  |  |  |  |  |
 | Spajanje s bazom podataka |  |  |  |  |  |  |  |
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
-| Backend |  |  |  |  |  |  |  |
-| Frontend |  |  |  |  |  |  |  |
+| Backend |  |  |  | 4 |  |  |  |
+| Frontend |  |  |  | 100 |  |  |  |

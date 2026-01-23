@@ -64,7 +64,7 @@
 
 ## PROGI – SASTANAK 4
 
-**Datum:** 21.11.2025  
+**Datum:** 09.01.2025  
 **Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
@@ -88,7 +88,7 @@
 
 ## PROGI – SASTANAK 5
 
-**Datum:** 05.12.2025  
+**Datum:** 16.01.2025  
 **Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
@@ -112,7 +112,7 @@
 
 ## PROGI – SASTANAK 6
 
-**Datum:** 12.12.2025  
+**Datum:** 21.01.2025  
 **Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
@@ -154,7 +154,7 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 | Sekvencijski dijagrami | 6 |  |  |  |  |  |  |
 | Dionici |  |  |  |  |  |  |  |
 | Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
-| Baza podataka |  | 1 |  |  |  |  |  |
+| Baza podataka |  |  |  |  |  |  |  |
 | Dijagram razreda | 2 |  |  |  |  |  |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 7 |  |  |  |  |  |  |

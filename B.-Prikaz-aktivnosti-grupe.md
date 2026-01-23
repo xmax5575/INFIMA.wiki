@@ -145,14 +145,14 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 | Zadatak | Noa | Fabijan | Matija | Lucija | Marija | Karlo | Max |
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
-| Opis projektnog zadatka | 2 | 1 |  |  |  |  | 6 |
-| Funkcionalni zahtjevi | 3 | 4 |  |  |  |  | 3 |
-| Ostali zahtjevi | 3 | 2 |  |  |  |  | 1 |
-| Dizajn aplikacije |  |  |  | 10 | 2 |  | 6 |
-| Opis pojedinih obrazaca | 2 |  |  |  | 8 |  |  |
-| Dijagram obrazaca | 5 |  |  |  | 6 |  |  |
-| Sekvencijski dijagrami | 6 |  |  |  | 5 |  |  |
-| Dionici |  |  |  |  |  | 2 |  |
+| Opis projektnog zadatka | 2 |  |  |  |  |  |  |
+| Funkcionalni zahtjevi | 3 |  |  |  |  |  |  |
+| Ostali zahtjevi | 3 |  |  |  |  |  |  |
+| Dizajn aplikacije |  |  |  |  |  |  |  |
+| Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
+| Dijagram obrazaca | 5 |  |  |  |  |  |  |
+| Sekvencijski dijagrami | 6 |  |  |  |  |  |  |
+| Dionici |  |  |  |  |  |  |  |
 | Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
 | Baza podataka |  | 1 |  |  |  |  |  |
 | Dijagram razreda | 2 |  |  |  |  |  |  |

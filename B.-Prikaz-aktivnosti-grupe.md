@@ -119,27 +119,27 @@
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici |  |  |  |  |  |  |  |
-| Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
+| Arhitektura i dizajn sustava | 3 |  |  |  |  | 3 |  |
 | Baza podataka |  |  | 6 |  | 15 |  |  |
-| Dijagram razreda | 2 |  |  |  |  |  |  |
+| Dijagram razreda | 2 |  |  |  |  | 4 |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 5 |  |  |  |  |  |  |
 | Dijagram komponenti | 6 |  |  |  |  |  |  |
 | Dijagram razmještaja | 4 |  |  |  |  | 4 |  |
-| Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  |  | 2 |
+| Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  | 1 | 2 |
 | Upute za puštanje u pogon | 2 |  |  |  |  | 6 |  |
 | Zaključak | 2 |  |  |  |  |  |  |
 | Izrada prezentacije |  |  |  |  |  |  |  |
 | Dnevnik sastajanja | 2 |  |  |  |  |  |  |
 | Popis literature | 1 |  |  |  |  |  |  |
 | Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
-| Istraživanje informacija i tehnologija |  |  |  |  |  |  |  |
+| Istraživanje informacija i tehnologija |  |  |  |  |  | 4 |  |
 | Deployment |  |  | 5 |  |  |  |  |
 | Izrada baze podataka |  |  | 3 |  | 7 |  |  |
 | Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
-| Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
-| Backend |  |  | 15 | 4 | 60 |  |  |
-| Frontend |  |  | 40 | 100 |  |  |  |
+| Ispitivanje komponenti i sustava | 5 |  |  |  |  | 3 |  |
+| Backend |  |  | 15 | 4 | 60 | 65 |  |
+| Frontend |  |  | 40 | 100 |  | 2 |  |
 
 
 ## Dijagram commitova

@@ -120,7 +120,7 @@
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici |  |  |  |  |  |  |  |
 | Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
-| Baza podataka |  |  |  |  |  |  |  |
+| Baza podataka |  |  |  |  | 20 |  |  |
 | Dijagram razreda | 2 |  |  |  |  |  |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 5 |  |  |  |  |  |  |
@@ -135,10 +135,10 @@
 | Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
 | Istraživanje informacija i tehnologija |  |  |  |  |  |  |  |
 | Deployment |  |  |  |  |  |  |  |
-| Izrada baze podataka |  |  |  |  |  |  |  |
-| Spajanje s bazom podataka |  |  |  |  |  |  |  |
+| Izrada baze podataka |  |  |  |  | 5 |  |  |
+| Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
-| Backend |  |  |  | 4 |  |  |  |
+| Backend |  |  |  | 4 |  | 50 |  |
 | Frontend |  |  |  | 100 |  |  |  |
 
 

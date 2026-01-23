@@ -110,16 +110,16 @@
 
 | Zadatak | Noa | Fabijan | Matija | Lucija | Marija | Karlo | Max |
 |-------|-----|---------|--------|--------|--------|-------|-----|
-| Upravljanje projektom |  |  |  |  |  |  |  |
+| Upravljanje projektom |  |  |  |  |  |  | 25 |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2 |  |  | 2 | 1 |  |  |
+| Funkcionalni zahtjevi | 2 |  |  | 2 | 1 |  | 1 |
 | Ostali zahtjevi | 2 |  |  |  |  |  |  |
 | Dizajn aplikacije |  |  | 4 | 6 |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
-| Dionici |  |  |  |  |  |  |  |
-| Arhitektura i dizajn sustava | 3 |  |  |  |  | 3 |  |
+| Dionici | 2 |  |  |  |  |  |  |
+| Arhitektura i dizajn sustava | 3 |  |  |  |  | 3 | 3 |
 | Baza podataka |  |  | 6 |  | 15 |  |  |
 | Dijagram razreda | 2 |  |  |  |  | 4 |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
@@ -127,19 +127,19 @@
 | Dijagram komponenti | 6 |  |  |  |  | 5 |  |
 | Dijagram razmještaja | 4 |  |  |  |  | 4 |  |
 | Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  | 1 | 2 |
-| Upute za puštanje u pogon | 2 |  |  |  |  | 6 |  |
+| Upute za puštanje u pogon | 2 |  |  |  |  | 6 | 2 |
 | Zaključak | 2 |  |  |  |  |  |  |
 | Izrada prezentacije |  |  |  |  |  |  |  |
 | Dnevnik sastajanja | 2 |  |  |  |  |  |  |
 | Popis literature | 1 |  |  |  |  |  |  |
 | Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
-| Istraživanje informacija i tehnologija |  |  |  |  |  | 4 |  |
-| Deployment |  |  | 5 |  |  |  |  |
+| Istraživanje informacija i tehnologija |  |  |  |  |  | 4 | 5 |
+| Deployment |  |  | 5 |  |  |  | 25 |
 | Izrada baze podataka |  |  | 3 |  | 7 |  |  |
 | Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
-| Ispitivanje komponenti i sustava | 5 |  |  |  |  | 3 |  |
-| Backend |  |  | 15 | 4 | 60 | 65 |  |
-| Frontend |  |  | 40 | 100 |  | 2 |  |
+| Ispitivanje komponenti i sustava | 5 |  |  |  |  | 3 | 5 |
+| Backend |  |  | 15 | 4 | 60 | 65 | 65 |
+| Frontend |  |  | 40 | 100 |  | 2 | 35 |
 
 
 ## Dijagram commitova

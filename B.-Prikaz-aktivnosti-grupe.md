@@ -146,20 +146,20 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 3 |  |  |  |  |  |  |
-| Ostali zahtjevi | 3 |  |  |  |  |  |  |
+| Funkcionalni zahtjevi | 2 |  |  |  |  |  |  |
+| Ostali zahtjevi | 2 |  |  |  |  |  |  |
 | Dizajn aplikacije |  |  |  |  |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
-| Sekvencijski dijagrami | 6 |  |  |  |  |  |  |
+| Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici |  |  |  |  |  |  |  |
 | Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
 | Baza podataka |  |  |  |  |  |  |  |
 | Dijagram razreda | 2 |  |  |  |  |  |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
-| Dijagram aktivnosti | 7 |  |  |  |  |  |  |
-| Dijagram komponenti | 7 |  |  |  |  |  |  |
-| Dijagram razmještaja | 6 |  |  |  |  | 4 |  |
+| Dijagram aktivnosti | 5 |  |  |  |  |  |  |
+| Dijagram komponenti | 6 |  |  |  |  |  |  |
+| Dijagram razmještaja | 4 |  |  |  |  | 4 |  |
 | Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  |  | 2 |
 | Upute za puštanje u pogon | 2 |  |  |  |  | 6 |  |
 | Zaključak | 2 |  |  |  |  |  |  |

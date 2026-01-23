@@ -112,7 +112,7 @@
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2 |  | 2 | 2 |  |  |  |
+| Funkcionalni zahtjevi | 2 |  | 2 | 2 | 1 |  |  |
 | Ostali zahtjevi | 2 |  |  |  |  |  |  |
 | Dizajn aplikacije |  |  | 4 | 6 |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |

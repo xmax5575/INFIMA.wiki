@@ -124,7 +124,7 @@
 | Dijagram razreda | 2 |  |  |  |  | 4 |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 5 |  |  |  |  |  |  |
-| Dijagram komponenti | 6 |  |  |  |  |  |  |
+| Dijagram komponenti | 6 |  |  |  |  | 5 |  |
 | Dijagram razmještaja | 4 |  |  |  |  | 4 |  |
 | Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  | 1 | 2 |
 | Upute za puštanje u pogon | 2 |  |  |  |  | 6 |  |

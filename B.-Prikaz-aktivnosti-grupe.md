@@ -138,3 +138,39 @@ Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svat
 
 - login funkcionalnost  
 - objavljivanje termina
+
+
+## Tablica aktivnosti
+
+| Zadatak | Noa | Fabijan | Matija | Lucija | Marija | Karlo | Max |
+|-------|-----|---------|--------|--------|--------|-------|-----|
+| Upravljanje projektom |  |  |  |  |  |  |  |
+| Opis projektnog zadatka | 2 | 1 |  |  |  |  | 6 |
+| Funkcionalni zahtjevi | 3 | 4 |  |  |  |  | 3 |
+| Ostali zahtjevi | 3 | 2 |  |  |  |  | 1 |
+| Dizajn aplikacije |  |  |  | 10 | 2 |  | 6 |
+| Opis pojedinih obrazaca | 2 |  |  |  | 8 |  |  |
+| Dijagram obrazaca | 5 |  |  |  | 6 |  |  |
+| Sekvencijski dijagrami | 6 |  |  |  | 5 |  |  |
+| Dionici |  |  |  |  |  | 2 |  |
+| Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
+| Baza podataka |  | 1 |  |  |  |  |  |
+| Dijagram razreda | 2 |  |  |  |  |  |  |
+| Dijagram stanja | 6 |  |  |  |  |  |  |
+| Dijagram aktivnosti | 7 |  |  |  |  |  |  |
+| Dijagram komponenti | 7 |  |  |  |  |  |  |
+| Dijagram razmještaja | 6 |  |  |  |  | 4 |  |
+| Popis korištenih tehnologija i aplikacija | 2 |  |  |  |  |  | 2 |
+| Upute za puštanje u pogon | 2 |  |  |  |  | 6 |  |
+| Zaključak | 2 |  |  |  |  |  |  |
+| Izrada prezentacije |  |  |  |  |  |  |  |
+| Dnevnik sastajanja | 2 |  |  |  |  |  |  |
+| Popis literature | 1 |  |  |  |  |  |  |
+| Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
+| Istraživanje informacija i tehnologija |  |  |  |  |  |  |  |
+| Deployment |  |  |  |  |  |  |  |
+| Izrada baze podataka |  |  |  |  |  |  |  |
+| Spajanje s bazom podataka |  |  |  |  |  |  |  |
+| Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
+| Backend |  |  |  |  |  |  |  |
+| Frontend |  |  |  |  |  |  |  |

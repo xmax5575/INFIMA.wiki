@@ -112,15 +112,15 @@
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  |  |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
-| Funkcionalni zahtjevi | 2 |  |  | 2 |  |  |  |
+| Funkcionalni zahtjevi | 2 |  | 2 | 2 |  |  |  |
 | Ostali zahtjevi | 2 |  |  |  |  |  |  |
-| Dizajn aplikacije |  |  |  | 6 |  |  |  |
+| Dizajn aplikacije |  |  | 4 | 6 |  |  |  |
 | Opis pojedinih obrazaca | 2 |  |  |  |  |  |  |
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici |  |  |  |  |  |  |  |
 | Arhitektura i dizajn sustava | 3 |  |  |  |  |  |  |
-| Baza podataka |  |  |  |  | 15 |  |  |
+| Baza podataka |  |  | 6 |  | 15 |  |  |
 | Dijagram razreda | 2 |  |  |  |  |  |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
 | Dijagram aktivnosti | 5 |  |  |  |  |  |  |
@@ -134,12 +134,12 @@
 | Popis literature | 1 |  |  |  |  |  |  |
 | Sastanci | 6 | 6 | 6 | 6 | 6 | 6 | 6 |
 | Istraživanje informacija i tehnologija |  |  |  |  |  |  |  |
-| Deployment |  |  |  |  |  |  |  |
-| Izrada baze podataka |  |  |  |  | 7 |  |  |
+| Deployment |  |  | 5 |  |  |  |  |
+| Izrada baze podataka |  |  | 3 |  | 7 |  |  |
 | Spajanje s bazom podataka |  |  |  |  | 5 |  |  |
 | Ispitivanje komponenti i sustava | 5 |  |  |  |  |  |  |
 | Backend |  |  |  | 4 | 50 |  |  |
-| Frontend |  |  |  | 100 |  |  |  |
+| Frontend |  |  | 40 | 100 |  |  |  |
 
 
 ## Dijagram commitova

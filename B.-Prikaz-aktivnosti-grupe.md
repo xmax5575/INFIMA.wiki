@@ -106,13 +106,6 @@
 
 
 
-## Svrha sastanka
-Cilj sastanka (i prethodnih sastanaka) bio je podijeliti zadatke tako da se svatko pobrine za svoj dio posla vezan uz deployment **verzije 1.0.0 INFIMA-e**, koja uključuje:
-
-- login funkcionalnost  
-- objavljivanje termina
-
-
 ## Tablica aktivnosti
 
 | Zadatak | Noa | Fabijan | Matija | Lucija | Marija | Karlo | Max |

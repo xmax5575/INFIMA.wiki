@@ -5,7 +5,7 @@
 ## PROGI – SASTANAK 1
 
 **Datum:** 16.10.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
 
@@ -24,7 +24,7 @@
 ## PROGI – SASTANAK 2
 
 **Datum:** 31.10.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
 
@@ -43,7 +43,7 @@
 ## PROGI – SASTANAK 3
 
 **Datum:** 07.11.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Tema sastanka:
 
@@ -53,7 +53,7 @@
 
 - **Marija** – izrada modela i deploy baze podataka na Supabase + izrada dijagrama baze
 - **Lucija** – izrada frontenda za prikaz termina i pripadajućih home stranica za učenika i instruktora + opis arhitekture
-- **Fabijan** – izrada viewova (ruta) i serializer-a za prijenos podataka o terminima iz baze prema frontendu
+- **Fabian** – izrada viewova (ruta) i serializer-a za prijenos podataka o terminima iz baze prema frontendu
 - **Karlo** – prikaz točnih podataka na karticama termina + dijagram razreda, opis arhitekture na visokoj razini i objašnjenje odabira arhitekture
 - **Matija** – deployment frontenda na Vercel
 - **Noa** – vođenje i uređivanje dokumentacije
@@ -65,7 +65,7 @@
 ## PROGI – SASTANAK 4
 
 **Datum:** 09.01.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
 
@@ -79,7 +79,7 @@
 ## PROGI – SASTANAK 5
 
 **Datum:** 16.01.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
 
@@ -95,7 +95,7 @@
 ## PROGI – SASTANAK 6
 
 **Datum:** 21.01.2025  
-**Prisustvovali:** Noa, Fabijan, Matija, Lucija, Marija, Karlo, Max
+**Prisustvovali:** Noa, Fabian, Matija, Lucija, Marija, Karlo, Max
 
 ### Teme sastanka:
 
@@ -108,7 +108,7 @@
 
 ## Tablica aktivnosti
 
-| Zadatak | Noa | Fabijan | Matija | Lucija | Marija | Karlo | Max |
+| Zadatak | Noa | Fabian | Matija | Lucija | Marija | Karlo | Max |
 |-------|-----|---------|--------|--------|--------|-------|-----|
 | Upravljanje projektom |  |  |  |  |  |  | 25 |
 | Opis projektnog zadatka | 2 |  |  |  |  |  |  |
@@ -119,7 +119,7 @@
 | Dijagram obrazaca | 5 |  |  |  |  |  |  |
 | Sekvencijski dijagrami | 5 |  |  |  |  |  |  |
 | Dionici | 2 |  |  |  |  |  |  |
-| Arhitektura i dizajn sustava | 3 | 5 |  |  |  | 3 | 3 |
+| Arhitektura i dizajn sustava | 3 |  |  |  |  | 3 | 3 |
 | Baza podataka |  | 2 | 6 |  | 15 |  |  |
 | Dijagram razreda | 2 |  |  |  |  | 4 |  |
 | Dijagram stanja | 6 |  |  |  |  |  |  |
